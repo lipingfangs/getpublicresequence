@@ -1,0 +1,2 @@
+# getpublicresequence
+一个让你的codex/openclaw/opencode自己去ncbi扒拉重测序数据的skill
