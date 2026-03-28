@@ -12,8 +12,12 @@
 - 🌍 **多中心支持**：自动识别并整合 SRR/ERR/DRR 数据
 
 ## 🚀 快速开始
+<img width="595" height="84" alt="75db1034-c988-4a45-9bda-b69018ee4716" src="https://github.com/user-attachments/assets/78c990a4-b6bf-4a4c-9ef7-916c42aad0b9" />
+
 
 加载 Skill 后，直接告诉 AI 你想检索的物种即可：
+
+
 AI 会自动完成以下操作：
 
 1. 构建 NCBI 检索式：`物种名[Organism] AND WGS`
